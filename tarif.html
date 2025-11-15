@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beeline - Тарифы</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .navbar {
+            background-color: #000000;
+        }
+        
+        .navbar-item {
+            color: white !important;
+        }
+        
+        .navbar-item:hover {
+            background-color: #333 !important;
+        }
+        
+        .beeline-yellow {
+            background-color: #ffde00;
+        }
+        
+        .beeline-black {
+            background-color: #000000;
+        }
+        
+        .footer {
+            background-color: #000000;
+            color: white;
+        }
+        
+        .social-icons a {
+            color: white;
+            margin-right: 15px;
+            font-size: 1.5rem;
+        }
+        
+        .logo {
+            font-weight: bold;
+            font-size: 1.5rem;
+        }
+        
+        .logo span {
+            color: #ffde00;
+        }
+        
+        .tariff-card {
+            border-top: 5px solid #ffde00;
+        }
+        
+        .hero-tariffs {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), 
+                        url('./img/i\ 1\ \(1\).svg');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+
+<body>
+   
+    <nav class="navbar" role="navigation" aria-label="main navigation">
+        <div class="navbar-brand">
+            <a class="navbar-item logo" href="index.html">
+                <span>Bee</span>line
+            </a>
+
+            <a role="button" class="navbar-burger" aria-label="menu" aria-expanded="false" data-target="navbarBasicExample">
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+            </a>
+        </div>
+
+        <div id="navbarBasicExample" class="navbar-menu">
+            <div class="navbar-start">
+                <a class="navbar-item" href="index.html">
+                    Главная
+                </a>
+
+                <a class="navbar-item" href="tarif.html">
+                    Тарифы
+                </a>
+
+                <a class="navbar-item" href="uslugi.html">
+                    Услуги
+                </a>
+
+                <a class="navbar-item" href="magazin.html">
+                    Магазин
+                </a>
+
+                <a class="navbar-item" href="support.html">
+                    Поддержка
+                </a>
+            </div>
+
+            <div class="navbar-end">
+                <div class="navbar-item">
+                    <div class="buttons">
+                        <a class="button is-warning is-light" href="login.html">
+                           
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+ 
+    <section class="hero is-medium hero-tariffs">
+        <div class="hero-body">
+            <div class="container has-text-centered">
+                <h1 class="title is-1 has-text-white">
+                    Наши тарифы
+                </h1>
+                <h2 class="subtitle has-text-white">
+                    Выберите подходящий тариф для ваших потребностей
+                </h2>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="section">
+        <div class="container">
+            <h2 class="title is-2 has-text-centered mb-6">Мобильные тарифы</h2>
+            
+            <div class="columns is-multiline">
+                <div class="column is-4">
+                    <div class="card tariff-card">
+                        <div class="card-content">
+                            <h3 class="title is-4">Эконом</h3>
+                            <p class="subtitle is-6">1500₸мес</p>
+                            <ul>
+                                <li>200 минут</li>
+                                <li>5 ГБ интернета</li>
+                                <li>100 SMS</li>
+                            </ul>
+                            <button class="button is-warning is-fullwidth mt-4">Выбрать</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="column is-4">
+                    <div class="card tariff-card">
+                        <div class="card-content">
+                            <h3 class="title is-4">Базовый</h3>
+                            <p class="subtitle is-6">2350₸/мес</p>
+                            <ul>
+                                <li>500 минут</li>
+                                <li>10 ГБ интернета</li>
+                                <li>Безлимитные SMS</li>
+                            </ul>
+                            <button class="button is-warning is-fullwidth mt-4">Выбрать</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="column is-4">
+                    <div class="card tariff-card">
+                        <div class="card-content">
+                            <h3 class="title is-4">Стандарт</h3>
+                            <p class="subtitle is-6">3400₸/мес</p>
+                            <ul>
+                                <li>1000 минут</li>
+                                <li>20 ГБ интернета</li>
+                                <li>Безлимитные SMS</li>
+                            </ul>
+                            <button class="button is-warning is-fullwidth mt-4">Выбрать</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="column is-4">
+                    <div class="card tariff-card">
+                        <div class="card-content">
+                            <h3 class="title is-4">Премиум</h3>
+                            <p class="subtitle is-6">7590₸/мес</p>
+                            <ul>
+                                <li>Безлимитные звонки</li>
+                                <li>50 ГБ интернета</li>
+                                <li>Безлимитные SMS</li>
+                            </ul>
+                            <button class="button is-warning is-fullwidth mt-4">Выбрать</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="column is-4">
+                    <div class="card tariff-card">
+                        <div class="card-content">
+                            <h3 class="title is-4">Бизнес</h3>
+                            <p class="subtitle is-6">12900₸/мес</p>
+                            <ul>
+                                <li>Безлимитные звонки</li>
+                                <li>100 ГБ интернета</li>
+                                <li>Безлимитные SMS</li>
+                                <li>Приоритетная поддержка</li>
+                            </ul>
+                            <button class="button is-warning is-fullwidth mt-4">Выбрать</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="column is-4">
+                    <div class="card tariff-card">
+                        <div class="card-content">
+                            <h3 class="title is-4">Семейный</h3>
+                            <p class="subtitle is-6">15000₸/мес</p>
+                            <ul>
+                                <li>4 SIM-карты</li>
+                                <li>Общий пакет 60 ГБ</li>
+                                <li>Безлимитные звонки внутри сети</li>
+                                <li>Общий счет</li>
+                            </ul>
+                            <button class="button is-warning is-fullwidth mt-4">Выбрать</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    >
+    <section class="section beeline-yellow">
+        <div class="container">
+            <h2 class="title is-2 has-text-centered mb-6">Домашний интернет</h2>
+            
+            <div class="columns">
+                <div class="column">
+                    <div class="card">
+                        <div class="card-content has-text-centered">
+                            <h3 class="title is-4">Базовый</h3>
+                            <p class="subtitle is-6">1690/мес</p>
+                            <ul>
+                                <li>Скорость до 100 Мбит/с</li>
+                                <li>Безлимитный трафик</li>
+                                <li>Wi-Fi роутер в аренду</li>
+                            </ul>
+                            <button class="button is-black is-fullwidth mt-4">Подключить</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="column">
+                    <div class="card">
+                        <div class="card-content has-text-centered">
+                            <h3 class="title is-4">Стандарт</h3>
+                            <p class="subtitle is-6">3490₸/мес</p>
+                            <ul>
+                                <li>Скорость до 200 Мбит/с</li>
+                                <li>Безлимитный трафик</li>
+                                <li>Wi-Fi роутер в аренду</li>
+                                <li>Антивирус</li>
+                            </ul>
+                            <button class="button is-black is-fullwidth mt-4">Подключить</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="column">
+                    <div class="card">
+                        <div class="card-content has-text-centered">
+                            <h3 class="title is-4">Премиум</h3>
+                            <p class="subtitle is-6">1690₸/мес</p>
+                            <ul>
+                                <li>Скорость до 500 Мбит/с</li>
+                                <li>Безлимитный трафик</li>
+                                <li>Wi-Fi роутер в подарок</li>
+                                <li>Премиум поддержка</li>
+                            </ul>
+                            <button class="button is-black is-fullwidth mt-4">Подключить</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="columns">
+                <div class="column is-3">
+                    <h3 class="title is-4 has-text-white">Beeline</h3>
+                    <p>Ведущий провайдер телекоммуникационных услуг в России.</p>
+                </div>
+                
+                <div class="column is-3">
+                    <h4 class="title is-5 has-text-white">Услуги</h4>
+                    <ul>
+                        <li><a href="uslugi.html" class="has-text-white">Мобильная связь</a></li>
+                        <li><a href="uslugi.html" class="has-text-white">Домашний интернет</a></li>
+                        <li><a href="uslugi.html" class="has-text-white">Телевидение</a></li>
+                        <li><a href="uslugi.html" class="has-text-white">Облачные сервисы</a></li>
+                    </ul>
+                </div>
+                
+                <div class="column is-3">
+                    <h4 class="title is-5 has-text-white">Поддержка</h4>
+                    <ul>
+                        <li><a href="support.html" class="has-text-white">Помощь</a></li>
+                        <li><a href="support.html" class="has-text-white">Частые вопросы</a></li>
+                        <li><a href="support.html" class="has-text-white">Обратная связь</a></li>
+                        <li><a href="login.html" class="has-text-white">Личный кабинет</a></li>
+                    </ul>
+                </div>
+                
+                <div class="column is-3">
+                    <h4 class="title is-5 has-text-white">Контакты</h4>
+                    <ul>
+                        <li class="has-text-white">8-800-700-06-00</li>
+                        <li class="has-text-white">info@beeline.ru</li>
+                        <li class="has-text-white">Москва, Ленинградский проспект, 39</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="content has-text-centered">
+                <p>&copy; 2023 Beeline. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+
+        document.addEventListener('DOMContentLoaded', () => {
+            const burger = document.querySelector('.navbar-burger');
+            const menu = document.querySelector('.navbar-menu');
+            
+            burger.addEventListener('click', () => {
+                burger.classList.toggle('is-active');
+                menu.classList.toggle('is-active');
+            });
+        });
+    </script>
+</body>
+
+</html>

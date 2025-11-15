@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beeline - Магазин</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        .navbar {
+            background-color: #000000;
+        }
+
+        .navbar-item {
+            color: white !important;
+        }
+
+        .navbar-item:hover {
+            background-color: #333 !important;
+        }
+
+        .beeline-yellow {
+            background-color: #ffde00;
+        }
+
+        .beeline-black {
+            background-color: #000000;
+        }
+
+        .footer {
+            background-color: #000000;
+            color: white;
+        }
+
+        .social-icons a {
+            color: rgb(255, 255, 255);
+            margin-right: 15px;
+            font-size: 1.5rem;
+        }
+
+        .logo {
+            font-weight: bold;
+            font-size: 1.5rem;
+        }
+
+        .logo span {
+            color: #ffde00;
+        }
+
+        .hero-shop {
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+                url('./img/i\ 1\ \(1\).svg');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .product-card {
+            transition: transform 0.3s;
+            height: 100%;
+        }
+
+        .product-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .price {
+            font-weight: bold;
+            font-size: 1.2rem;
+            color: #ffde00;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar" role="navigation" aria-label="main navigation">
+        <div class="navbar-brand">
+            <a class="navbar-item logo" href="index.html">
+                <span>Bee</span>line
+            </a>
+
+            <a role="button" class="navbar-burger" aria-label="menu" aria-expanded="false"
+                data-target="navbarBasicExample">
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+            </a>
+        </div>
+
+        <div id="navbarBasicExample" class="navbar-menu">
+            <div class="navbar-start">
+                <a class="navbar-item" href="index.html">
+                    Главная
+                </a>
+
+                <a class="navbar-item" href="tarif.html">
+                    Тарифы
+                </a>
+
+                <a class="navbar-item" href="uslugi.html">
+                    Услуги
+                </a>
+
+                <a class="navbar-item" href="magazin.html">
+                    Магазин
+                </a>
+
+                <a class="navbar-item" href="support.html">
+                    Поддержка
+                </a>
+            </div>
+
+            <div class="navbar-end">
+                <div class="navbar-item">
+                    <div class="buttons">
+                        <a class="button is-warning is-light" href="login.html">
+                            <strong>Личный кабинет</strong>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+
+    <section class="hero is-medium hero-shop">
+        <div class="hero-body">
+            <div class="container has-text-centered">
+                <h1 class="title is-1 has-text-white">
+                    Beeline Shop
+                    <i class="fa-solid fa-basket-shopping ml-3"></i>
+                </h1>
+                <h2 class="subtitle has-text-white">
+                    Лучшие смартфоны и аксессуары по выгодным ценам
+                </h2>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="section">
+        <div class="container">
+            <h2 class="title is-2 has-text-centered mb-6">Смартфоны <i class="fa-solid fa-mobile-screen-button"></i>
+            </h2>
+
+            <div class="columns is-multiline">
+                <div class="column is-4">
+                    <div class="card product-card">
+                        <div class="card-image">
+                            <figure class="image is-4by3">
+                                <img src="./img/Link (2).svg" alt="Смартфон">
+                            </figure>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="title is-4">Samsung Galaxy A56 5G 128GB
+                                y</h3>
+                            <p class="subtitle is-6">Новейший флагман от Samsung</p>
+                            <div class="content">
+                                <ul>
+                                    <li>6.1" Super Retina XDR</li>
+                                    <li>Система камер 48 МП</li>
+                                    <li>Чип A16 Bionic</li>
+                                </ul>
+                            </div>
+                            <div class="price">от 199000₸</div>
+                            <button class="button is-warning is-fullwidth mt-3">Купить</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="column is-4">
+                    <div class="card product-card">
+                        <div class="card-image">
+                            <figure class="image is-4by3">
+                                <img src="./img/Link (4).svg" alt="Смартфон">
+                            </figure>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="title is-4">OPPO A5 6/128GB Aurora Green</h3>
+                            <p class="subtitle is-6">Мощный Android-смартфон</p>
+                            <div class="content">
+                                <ul>
+                                    <li>6.1" Dynamic AMOLED 2X</li>
+                                    <li>Тройная камера 50 МП</li>
+                                    <li>Процессор Snapdragon 8</li>
+                                </ul>
+                            </div>
+                            <div class="price"> 189000₸</div>
+                            <button class="button is-warning is-fullwidth mt-3">Купить</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="column is-4">
+                    <div class="card product-card">
+                        <div class="card-image">
+                            <figure class="image is-4by3">
+                                <img src="./img/Link (6).svg" alt="Смартфон">
+                            </figure>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="title is-4">Xiaomi Redmi A5 4/128GB</h3>
+                            <p class="subtitle is-6">Флагман с отличным соотношением цены и качества</p>
+                            <div class="content">
+                                <ul>
+                                    <li>6.36" AMOLED</li>
+                                    <li>Тройная камера Leica 50 МП</li>
+                                </ul>
+                            </div>
+                            <div class="price">256000₸</div>
+                            <button class="button is-warning is-fullwidth mt-3">Купить</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="section beeline-yellow">
+        <div class="container">
+            <h2 class="title is-2 has-text-centered mb-6">Аксессуары <i class="fa-solid fa-computer-mouse"></i></h2>
+
+            <div class="columns is-multiline">
+                <div class="column is-3">
+                    <div class="card">
+                        <div class="card-image">
+                            <figure class="image is-4by3">
+                                <img src="./img/63952956522526.jpg.svg" alt="Наушники">
+                            </figure>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="title is-5">Беспроводные наушники</h3>
+
+                            <div class="price">15000₸</div>
+                            <button class="button is-black is-fullwidth mt-3">Купить</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="column is-3">
+                    <div class="card">
+                        <div class="card-image">
+                            <figure class="image is-4by3">
+                                <img src="./img/63928978014238.jpg (1).png" alt="Power Bank">
+                            </figure>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="title is-5">Power Bank 10000 mAh</h3>
+                            <div class="price">6000₸</div>
+                            <button class="button is-black is-fullwidth mt-3">Купить</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="column is-3">
+                    <div class="card">
+                        <div class="card-image">
+                            <figure class="image is-4by3">
+                                <img src="./img/85793557086238.jpg (1).jpg" alt="Чехол">
+                            </figure>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="title is-5">Power Bank 20000 mAh</h3>
+                            <div class="price">12000₸</div>
+                            <button class="button is-black is-fullwidth mt-3">Купить</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="column is-3">
+                    <div class="card">
+                        <div class="card-image">
+                            <figure class="image is-4by3">
+                                <img src="./img/83275060412446.jpg.svg" alt="Кабель">
+                            </figure>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="title is-5">Кабель USB-C 2м</h3>
+                            <div class="price">16000₸</div>
+                            <button class="button is-black is-fullwidth mt-3">Купить</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <h2 class="title is-2 has-text-centered mb-6">Оборудование для дома</h2>
+
+            <div class="columns">
+                <div class="column">
+                    <div class="card">
+                        <div class="card-image">
+                            <figure class="image is-4by3">
+                                <img src="./img/Section.svg" alt="Wi-Fi роутер">
+                            </figure>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="title is-4">Wi-Fi роутер</h3>
+                            <p class="subtitle is-6">Двухдиапазонный маршрутизатор</p>
+                            <div class="content">
+                                <ul>
+                                    <li>Скорость до 500 Мбит/с</li>
+                                    <li>4 антенны</li>
+                                    <li>Поддержка MU-MIMO</li>
+                                </ul>
+                            </div>
+                            <div class="price">26000₸</div>
+                            <button class="button is-warning is-fullwidth mt-3">Купить</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="column">
+                    <div class="card">
+                        <div class="card-image">
+                            <figure class="image is-4by3">
+                                <img src="./img/Component 15.svg"
+                                    alt="ТВ приставка">
+                            </figure>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="title is-4">Wi-fi Pro роутер</h3>
+                            <p class="subtitle is-6">Улучшенная версия</p>
+                            <div class="content">
+                                <ul>
+                                    <li>Скорость до 1200 Мбит/с</li>
+                                    <li>4 антенны</li>
+                                    <li>Поддержка MU-MIMO</li>
+                                </ul>
+                            </div>
+                            <div class="price">36000₸</div>
+                            <button class="button is-warning is-fullwidth mt-3">Купить</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="column">
+                    <div class="card">
+                        <div class="card-image">
+                            <figure class="image is-4by3">
+                                <img src="./img/"
+                                    alt="Камера видеонаблюдения">
+                            </figure>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="title is-4">Камера видеонаблюдения</h3>
+                            <p class="subtitle is-6">Умная камера для дома</p>
+                            <div class="content">
+                                <ul>
+                                    <li>Разрешение 1080p</li>
+                                    <li>Ночное видение</li>
+                                    <li>Двусторонняя аудиосвязь</li>
+                                </ul>
+                            </div>
+                            <div class="price">27400₸</div>
+                            <button class="button is-warning is-fullwidth mt-3">Купить</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="columns">
+                <div class="column is-3">
+                    <h3 class="title is-4 has-text-white">Beeline</h3>
+                    <p>Ведущий провайдер телекоммуникационных услуг в Казахстане.</p>
+                </div>
+
+                <div class="column is-3">
+                    <h4 class="title is-5 has-text-white">Услуги</h4>
+                    <ul>
+                        <li><a href="uslugi.html" class="has-text-white">Мобильная связь</a></li>
+                        <li><a href="uslugi.html" class="has-text-white">Домашний интернет</a></li>
+                        <li><a href="uslugi.html" class="has-text-white">Телевидение</a></li>
+                        <li><a href="uslugi.html" class="has-text-white">Облачные сервисы</a></li>
+                    </ul>
+                </div>
+
+                <div class="column is-3">
+                    <h4 class="title is-5 has-text-white">Поддержка</h4>
+                    <ul>
+                        <li><a href="support.html" class="has-text-white">Помощь</a></li>
+                        <li><a href="support.html" class="has-text-white">Частые вопросы</a></li>
+                        <li><a href="support.html" class="has-text-white">Обратная связь</a></li>
+                
+                    </ul>
+                </div>
+
+                <div class="column is-3">
+                    <h4 class="title is-5 has-text-white">Контакты</h4>
+                    <ul>
+                        <li class="has-text-white">8-800-700-06-00</li>
+                        <li class="has-text-white">info@beeline.ru</li>
+                        <li class="has-text-white">Астана, Ленинградский проспект, 39</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="content has-text-centered">
+                <p>&copy; 2025 Beeline. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+
+        document.addEventListener('DOMContentLoaded', () => {
+            const burger = document.querySelector('.navbar-burger');
+            const menu = document.querySelector('.navbar-menu');
+
+            burger.addEventListener('click', () => {
+                burger.classList.toggle('is-active');
+                menu.classList.toggle('is-active');
+            });
+        });
+    </script>
+</body>
+
+</html>

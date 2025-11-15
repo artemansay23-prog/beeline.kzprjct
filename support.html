@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beeline - Поддержка</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .navbar {
+            background-color: #000000;
+        }
+
+        .navbar-item {
+            color: white !important;
+        }
+
+        .navbar-item:hover {
+            background-color: #333 !important;
+        }
+
+        .beeline-yellow {
+            background-color: #ffde00;
+        }
+
+        .beeline-black {
+            background-color: #000000;
+        }
+
+        .footer {
+            background-color: #000000;
+            color: white;
+        }
+
+        .social-icons a {
+            color: white;
+            margin-right: 15px;
+            font-size: 1.5rem;
+        }
+
+        .logo {
+            font-weight: bold;
+            font-size: 1.5rem;
+        }
+
+        .logo span {
+            color: #ffde00;
+        }
+
+        .hero-support {
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+                url('./img/i\ 1\ \(1\).svg');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .faq-item {
+            margin-bottom: 1rem;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 1rem;
+        }
+
+        .faq-question {
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        .faq-answer {
+            display: none;
+            margin-top: 0.5rem;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar" role="navigation" aria-label="main navigation">
+        <div class="navbar-brand">
+            <a class="navbar-item logo" href="index.html">
+                <span>Bee</span>line
+            </a>
+
+            <a role="button" class="navbar-burger" aria-label="menu" aria-expanded="false"
+                data-target="navbarBasicExample">
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+            </a>
+        </div>
+
+        <div id="navbarBasicExample" class="navbar-menu">
+            <div class="navbar-start">
+                <a class="navbar-item" href="index.html">
+                    Главная
+                </a>
+
+                <a class="navbar-item" href="tarif.html">
+                    Тарифы
+                </a>
+
+                <a class="navbar-item" href="uslugi.html">
+                    Услуги
+                </a>
+
+                <a class="navbar-item" href="magazin.html">
+                    Магазин
+                </a>
+
+                <a class="navbar-item" href="support.html">
+                    Поддержка
+                </a>
+            </div>
+
+            <div class="navbar-end">
+                <div class="navbar-item">
+                    <div class="buttons">
+                        <a class="button is-warning is-light" href="login.html">
+                      
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+
+    <section class="hero is-medium hero-support">
+        <div class="hero-body">
+            <div class="container has-text-centered">
+                <h1 class="title is-1 has-text-white">
+                    Служба поддержки
+                </h1>
+                <h2 class="subtitle has-text-white">
+                    Мы всегда готовы помочь вам с любыми вопросами
+                </h2>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <h2 class="title is-2 has-text-centered mb-6">Свяжитесь с нами</h2>
+
+            <div class="columns">
+                <div class="column is-6">
+                    <div class="card">
+                        <div class="card-content">
+                            <h3 class="title is-4">Контактная информация</h3>
+
+                            <div class="content mt-5">
+                                <p>
+                                    <span class="icon has-text-warning">
+                                        <i class="fas fa-phone"></i>
+                                    </span>
+                                    <strong>Телефон:</strong> 8-800-700-06-00
+                                </p>
+
+                                <p>
+                                    <span class="icon has-text-warning">
+                                        <i class="fas fa-envelope"></i>
+                                    </span>
+                                    <strong>Email:</strong> support@beeline.ru
+                                </p>
+
+                                <p>
+                                    <span class="icon has-text-warning">
+                                        <i class="fas fa-comments"></i>
+                                    </span>
+                                    <strong>Онлайн-чат:</strong> Доступен 24/7
+                                </p>
+
+                                <p>
+                                    <span class="icon has-text-warning">
+                                        <i class="fas fa-map-marker-alt"></i>
+                                    </span>
+                                    <strong>Адрес:</strong> Москва, Ленинградский проспект, 39
+                                </p>
+                            </div>
+
+                            <div class="social-icons mt-5">
+                                <a href="#"><i class="fab fa-vk"></i></a>
+                                <a href="#"><i class="fab fa-telegram"></i></a>
+                                <a href="#"><i class="fab fa-instagram"></i></a>
+                                <a href="#"><i class="fab fa-youtube"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="column is-6">
+                    <div class="card">
+                        <div class="card-content">
+                            <h3 class="title is-4">Напишите нам</h3>
+
+                            <form>
+                                <div class="field">
+                                    <label class="label">Имя</label>
+                                    <div class="control">
+                                        <input class="input" type="text" placeholder="Ваше имя">
+                                    </div>
+                                </div>
+
+                                <div class="field">
+                                    <label class="label">Email</label>
+                                    <div class="control">
+                                        <input class="input" type="email" placeholder="Ваш email">
+                                    </div>
+                                </div>
+
+                                <div class="field">
+                                    <label class="label">Тема</label>
+                                    <div class="control">
+                                        <div class="select is-fullwidth">
+                                            <select>
+                                                <option>Вопрос по тарифу</option>
+                                                <option>Техническая проблема</option>
+                                                <option>Вопрос по оплате</option>
+                                                <option>Другое</option>
+                                            </select>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="field">
+                                    <label class="label">Сообщение</label>
+                                    <div class="control">
+                                        <textarea class="textarea" placeholder="Ваше сообщение"></textarea>
+                                    </div>
+                                </div>
+
+                                <div class="field">
+                                    <div class="control">
+                                        <button class="button is-warning is-fullwidth">Отправить</button>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="section beeline-yellow">
+        <div class="container">
+            <h2 class="title is-2 has-text-centered mb-6">Часто задаваемые вопросы</h2>
+
+            <div class="content">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        Как подключить услуги Beeline?
+                    </div>
+                    <div class="faq-answer">
+                        Вы можете подключить услуги Beeline онлайн через наш сайт, в мобильном приложении или посетив
+                        один из наших салонов связи.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        Как пополнить счет?
+                    </div>
+                    <div class="faq-answer">
+                        Вы можете пополнить счет через личный кабинет, мобильное приложение, банковской картой, в
+                        терминалах оплаты или через интернет-банкинг.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        Что делать, если нет интернета?
+                    </div>
+                    <div class="faq-answer">
+                        Проверьте баланс на счете, перезагрузите устройство и роутер. Если проблема не решена, свяжитесь
+                        с нашей технической поддержкой по телефону 8-800-700-06-00.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        Как сменить тарифный план?
+                    </div>
+                    <div class="faq-answer">
+                        Вы можете сменить тарифный план через личный кабинет на нашем сайте, в мобильном приложении или
+                        обратившись в службу поддержки.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        Как активировать roaming?
+                    </div>
+                    <div class="faq-answer">
+                        Для активации roaming войдите в личный кабинет, выберите раздел "Услуги" и активируйте опцию
+                        "Роуминг". Также вы можете обратиться в службу поддержки.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Полезные ссылки -->
+    <section class="section">
+        <div class="container">
+            <h2 class="title is-2 has-text-centered mb-6">Полезные ссылки</h2>
+
+            <div class="columns">
+                <div class="column">
+                    <div class="card">
+                        <div class="card-content has-text-centered">
+                            <div class="icon is-large has-text-warning mb-4">
+                                <i class="fas fa-user-circle fa-3x"></i>
+                            </div>
+                            <h3 class="title is-4">Личный кабинет</h3>
+                            <p>Управляйте своими услугами, пополняйте счет и отслеживайте статистику</p>
+                            <a class="button is-warning mt-3" href="login.html">Войти</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="column">
+                    <div class="card">
+                        <div class="card-content has-text-centered">
+                            <div class="icon is-large has-text-warning mb-4">
+                                <i class="fas fa-file-invoice-dollar fa-3x"></i>
+                            </div>
+                            <h3 class="title is-4">Оплата услуг</h3>
+                            <p>Быстро и безопасно оплатите услуги связи онлайн</p>
+                            <a class="button is-warning mt-3" href="#">Оплатить</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="column">
+                    <div class="card">
+                        <div class="card-content has-text-centered">
+                            <div class="icon is-large has-text-warning mb-4">
+                                <i class="fas fa-map-marked-alt fa-3x"></i>
+                            </div>
+                            <h3 class="title is-4">Карта покрытия</h3>
+                            <p>Проверьте качество связи в вашем регионе</p>
+                            <a class="button is-warning mt-3" href="#">Посмотреть</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <footer class="footer">
+        <div class="container">
+            <div class="columns">
+                <div class="column is-3">
+                    <h3 class="title is-4 has-text-white">Beeline</h3>
+                    <p>Ведущий провайдер телекоммуникационных услуг в России.</p>
+                </div>
+
+                <div class="column is-3">
+                    <h4 class="title is-5 has-text-white">Услуги</h4>
+                    <ul>
+                        <li><a href="uslugi.html" class="has-text-white">Мобильная связь</a></li>
+                        <li><a href="uslugi.html" class="has-text-white">Домашний интернет</a></li>
+                        <li><a href="uslugi.html" class="has-text-white">Телевидение</a></li>
+                        <li><a href="uslugi.html" class="has-text-white">Облачные сервисы</a></li>
+                    </ul>
+                </div>
+
+                <div class="column is-3">
+                    <h4 class="title is-5 has-text-white">Поддержка</h4>
+                    <ul>
+                        <li><a href="support.html" class="has-text-white">Помощь</a></li>
+                        <li><a href="support.html" class="has-text-white">Частые вопросы</a></li>
+                        <li><a href="support.html" class="has-text-white">Обратная связь</a></li>
+
+                    </ul>
+                </div>
+
+                <div class="column is-3">
+                    <h4 class="title is-5 has-text-white">Контакты</h4>
+                    <ul>
+                        <li class="has-text-white">8-800-700-06-00</li>
+                        <li class="has-text-white">info@beeline.ru</li>
+                        <li class="has-text-white">Москва, Ленинградский проспект, 39</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="content has-text-centered">
+                <p>&copy; 2025 Beeline. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+
+        document.addEventListener('DOMContentLoaded', () => {
+            const burger = document.querySelector('.navbar-burger');
+            const menu = document.querySelector('.navbar-menu');
+
+            burger.addEventListener('click', () => {
+                burger.classList.toggle('is-active');
+                menu.classList.toggle('is-active');
+            });
+
+
+            const faqQuestions = document.querySelectorAll('.faq-question');
+
+            faqQuestions.forEach(question => {
+                question.addEventListener('click', () => {
+                    const answer = question.nextElementSibling;
+                    answer.style.display = answer.style.display === 'block' ? 'none' : 'block';
+                });
+            });
+        });
+    </script>
+</body>
+
+</html>

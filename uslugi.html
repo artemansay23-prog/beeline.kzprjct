@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beeline - Услуги</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .navbar {
+            background-color: #000000;
+        }
+        
+        .navbar-item {
+            color: white !important;
+        }
+        
+        .navbar-item:hover {
+            background-color: #333 !important;
+        }
+        
+        .beeline-yellow {
+            background-color: #ffde00;
+        }
+        
+        .beeline-black {
+            background-color: #000000;
+        }
+        
+        .footer {
+            background-color: #000000;
+            color: white;
+        }
+        
+        .social-icons a {
+            color: white;
+            margin-right: 15px;
+            font-size: 1.5rem;
+        }
+        
+        .logo {
+            font-weight: bold;
+            font-size: 1.5rem;
+        }
+        
+        .logo span {
+            color: #ffde00;
+        }
+        
+        .hero-services {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), 
+                        url('./img/i\ 1\ \(1\).svg');
+            background-size: cover;
+            background-position: center;
+        }
+        
+        .service-card {
+            transition: transform 0.3s;
+            height: 100%;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-5px);
+        }
+    </style>
+</head>
+
+<body>
+ 
+    <nav class="navbar" role="navigation" aria-label="main navigation">
+        <div class="navbar-brand">
+            <a class="navbar-item logo" href="index.html">
+                <span>Bee</span>line
+            </a>
+
+            <a role="button" class="navbar-burger" aria-label="menu" aria-expanded="false" data-target="navbarBasicExample">
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+            </a>
+        </div>
+
+        <div id="navbarBasicExample" class="navbar-menu">
+            <div class="navbar-start">
+                <a class="navbar-item" href="index.html">
+                    Главная
+                </a>
+
+                <a class="navbar-item" href="tarif.html">
+                    Тарифы
+                </a>
+
+                <a class="navbar-item" href="uslugi.html">
+                    Услуги
+                </a>
+
+                <a class="navbar-item" href="magazin.html">
+                    Магазин
+                </a>
+
+                <a class="navbar-item" href="support.html">
+                    Поддержка
+                </a>
+            </div>
+
+            <div class="navbar-end">
+                <div class="navbar-item">
+                    <div class="buttons">
+                        <a class="button is-warning is-light" href="login.html">
+                       
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+
+    <section class="hero is-medium hero-services">
+        <div class="hero-body">
+            <div class="container has-text-centered">
+                <h1 class="title is-1 has-text-white">
+                    Наши услуги
+                </h1>
+                <h2 class="subtitle has-text-white">
+                    Полный спектр телекоммуникационных услуг для дома и бизнеса
+                </h2>
+            </div>
+        </div>
+    </section>
+
+ 
+    <section class="section">
+        <div class="container">
+            <h2 class="title is-2 has-text-centered mb-6">Основные услуги</h2>
+            
+            <div class="columns is-multiline">
+                <div class="column is-6">
+                    <div class="card service-card">
+                        <div class="card-content">
+                            <div class="media">
+                                <div class="media-left">
+                                    <div class="icon is-large has-text-warning">
+                                        <i class="fas fa-wifi fa-2x"></i>
+                                    </div>
+                                </div>
+                                <div class="media-content">
+                                    <h3 class="title is-4">Домашний интернет</h3>
+                                    <p>Высокоскоростной интернет для вашего дома с гарантированной скоростью и стабильностью соединения.</p>
+                                    <a class="button is-warning mt-3" href="tarif.html">Подробнее</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="column is-6">
+                    <div class="card service-card">
+                        <div class="card-content">
+                            <div class="media">
+                                <div class="media-left">
+                                    <div class="icon is-large has-text-warning">
+                                        <i class="fas fa-mobile-alt fa-2x"></i>
+                                    </div>
+                                </div>
+                                <div class="media-content">
+                                    <h3 class="title is-4">Мобильная связь</h3>
+                                    <p>Качественная мобильная связь с широким покрытием по всей стране и выгодными тарифными планами.</p>
+                                    <a class="button is-warning mt-3" href="tarif.html">Подробнее</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="column is-6">
+                    <div class="card service-card">
+                        <div class="card-content">
+                            <div class="media">
+                                <div class="media-left">
+                                    <div class="icon is-large has-text-warning">
+                                        <i class="fas fa-tv fa-2x"></i>
+                                    </div>
+                                </div>
+                                <div class="media-content">
+                                    <h3 class="title is-4">Цифровое ТВ</h3>
+                                    <p>Более 200 каналов в HD-качестве, включая эксклюзивный контент и функцию "Умный поиск".</p>
+                                    <a class="button is-warning mt-3" href="#">Подробнее</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="column is-6">
+                    <div class="card service-card">
+                        <div class="card-content">
+                            <div class="media">
+                                <div class="media-left">
+                                    <div class="icon is-large has-text-warning">
+                                        <i class="fas fa-cloud fa-2x"></i>
+                                    </div>
+                                </div>
+                                <div class="media-content">
+                                    <h3 class="title is-4">Облачное хранилище</h3>
+                                    <p>Безопасное хранение ваших файлов в облаке с доступом с любого устройства в любое время.</p>
+                                    <a class="button is-warning mt-3" href="#">Подробнее</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="column is-6">
+                    <div class="card service-card">
+                        <div class="card-content">
+                            <div class="media">
+                                <div class="media-left">
+                                    <div class="icon is-large has-text-warning">
+                                        <i class="fas fa-shield-alt fa-2x"></i>
+                                    </div>
+                                </div>
+                                <div class="media-content">
+                                    <h3 class="title is-4">Антивирус</h3>
+                                    <p>Защитите свои устройства от вирусов, вредоносных программ и кибератак с нашим антивирусным решением.</p>
+                                    <a class="button is-warning mt-3" href="#">Подробнее</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="column is-6">
+                    <div class="card service-card">
+                        <div class="card-content">
+                            <div class="media">
+                                <div class="media-left">
+                                    <div class="icon is-large has-text-warning">
+                                        <i class="fas fa-gamepad fa-2x"></i>
+                                    </div>
+                                </div>
+                                <div class="media-content">
+                                    <h3 class="title is-4">Игровые сервисы</h3>
+                                    <p>Оптимизированные игровые тарифы с низким пингом, эксклюзивный контент и специальные предложения для геймеров.</p>
+                                    <a class="button is-warning mt-3" href="#">Подробнее</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+ 
+    <section class="section beeline-yellow">
+        <div class="container">
+            <h2 class="title is-2 has-text-centered mb-6">Дополнительные услуги</h2>
+            
+            <div class="columns is-multiline">
+                <div class="column is-4">
+                    <div class="card">
+                        <div class="card-content has-text-centered">
+                            <div class="icon is-large has-text-black mb-4">
+                                <i class="fas fa-phone fa-2x"></i>
+                            </div>
+                            <h3 class="title is-4">Голосовой помощник</h3>
+                            <p>Умный помощник для управления услугами голосом</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="column is-4">
+                    <div class="card">
+                        <div class="card-content has-text-centered">
+                            <div class="icon is-large has-text-black mb-4">
+                                <i class="fas fa-music fa-2x"></i>
+                            </div>
+                            <h3 class="title is-4">Музыка</h3>
+                            <p>Доступ к миллионам треков без рекламы</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="column is-4">
+                    <div class="card">
+                        <div class="card-content has-text-centered">
+                            <div class="icon is-large has-text-black mb-4">
+                                <i class="fas fa-video fa-2x"></i>
+                            </div>
+                            <h3 class="title is-4">Видеосервисы</h3>
+                            <p>Популярные стриминговые платформы со скидкой</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <footer class="footer">
+        <div class="container">
+            <div class="columns">
+                <div class="column is-3">
+                    <h3 class="title is-4 has-text-white">Beeline</h3>
+                    <p>Ведущий провайдер телекоммуникационных услуг в России.</p>
+                </div>
+                
+                <div class="column is-3">
+                    <h4 class="title is-5 has-text-white">Услуги</h4>
+                    <ul>
+                        <li><a href="uslugi.html" class="has-text-white">Мобильная связь</a></li>
+                        <li><a href="uslugi.html" class="has-text-white">Домашний интернет</a></li>
+                        <li><a href="uslugi.html" class="has-text-white">Телевидение</a></li>
+                        <li><a href="uslugi.html" class="has-text-white">Облачные сервисы</a></li>
+                    </ul>
+                </div>
+                
+                <div class="column is-3">
+                    <h4 class="title is-5 has-text-white">Поддержка</h4>
+                    <ul>
+                        <li><a href="support.html" class="has-text-white">Помощь</a></li>
+                        <li><a href="support.html" class="has-text-white">Частые вопросы</a></li>
+                        <li><a href="support.html" class="has-text-white">Обратная связь</a></li>
+        
+                    </ul>
+                </div>
+                
+                <div class="column is-3">
+                    <h4 class="title is-5 has-text-white">Контакты</h4>
+                    <ul>
+                        <li class="has-text-white">8-800-700-06-00</li>
+                        <li class="has-text-white">info@beeline.ru</li>
+                        <li class="has-text-white">Москва, Ленинградский проспект, 39</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="content has-text-centered">
+                <p>&copy; 2025 Beeline. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        
+        document.addEventListener('DOMContentLoaded', () => {
+            const burger = document.querySelector('.navbar-burger');
+            const menu = document.querySelector('.navbar-menu');
+            
+            burger.addEventListener('click', () => {
+                burger.classList.toggle('is-active');
+                menu.classList.toggle('is-active');
+            });
+        });
+    </script>
+</body>
+
+</html>
